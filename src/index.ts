@@ -58,7 +58,3 @@ for (const file of toolFiles) {
 // Start receiving messages on stdin and sending messages on stdout
 const transport = new StdioServerTransport();
 await server.connect(transport);
-
-
-
-planka.createTaskList("1561645384764228964", "Wizard Steps & Requirements", true, 1)
